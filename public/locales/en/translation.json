@@ -190,6 +190,7 @@
         "trains": "Train data finder"
     },
     "awards": {
+        "diarioAragon": "Buenos días Aragon. November 26, 2026. I was interviewed on the radio program 'Buenos Días Aragón,' where I spoke about my role as an organizer of a11yconf and about my talk at that conference. Available at the 03:19:30 mark.",
         "weaaareinfinity": "weAAAre. December 22nd. Online. Infinity war: Accessibility vs cybersegurity",
         "clau": "CLAU, Latin American Congress on Accessibility and Usability. November 19th. Online. ARIA Attributes: The sixth sense of accessibility",
         "nerdearla": "Nerdearla Mexico. November 18. Online. 'Hi, Mom!': Accessibility for those not born digital",
@@ -254,7 +255,10 @@
         "mentorAdalab": "Mentor at Adalab during two promotions",
         "les": "Volunteer at Ludo Ergo Sum, an event of board and role-playing games",
         "freak": "Volunteer at Freak Wars, a wargames event",
-        "gdgRol": "Google Developer Groups Madrid. October 8. Madrid. Dungeons, Dragons, and Development: How playing RPGs improved my soft skills"
+        "gdgRol": "Google Developer Groups Madrid. October 8. Madrid. Dungeons, Dragons, and Development: How playing RPGs improved my soft skills",
+        "aragonOne": "Buenos Días Aragon, Aragón Radio",
+        "aragonTwo": "November 26, 2026, 10:25 am",
+        "aragonThree":  "I was interviewed on the radio program 'Buenos Días Aragón,' where I spoke about my role as an organizer of a11yconf and about my talk at that conference. Available at the 03:19:30 mark."
     },
     "collaborations": {
         "volunteering": "Volunteering",

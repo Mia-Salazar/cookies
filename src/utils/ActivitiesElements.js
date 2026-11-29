@@ -102,14 +102,14 @@ export const speechesArray = [
 	},
 	{ 
 		isWorkshop: false, 
-		hasVideo: false, 
+		hasVideo: true, 
 		year: 2026, 
 		lang: "en", 
 		aria: "awards.talks", 
 		icon: "microphone", 
 		text: "awards.wp",
 		imageSrc: wp,
-		speechLink: "https://wpaccessibility.day/2026/schedule/"
+		speechLink: "https://www.youtube.com/watch?v=c4qAoM35k_E"
 	},
 	{ 
 		isWorkshop: false, 
@@ -556,6 +556,12 @@ export const speechesArray = [
 ]
 
 export const interviewsArray = [
+	{ year: 2026, 
+		lang: "es", 
+		aria: "awards.interviewText", 
+		icon: "venus", 
+		text: "awards.diarioAragon", 
+		speechLink: "https://www.aragonplay.es/show/buenos-dias-aragon-informativo/episode/buenos-dias-aragon-informativo-26-11-2026-07-00" },
 	{ year: 2024, 
 		lang: "es", 
 		aria: "awards.interviewText", 

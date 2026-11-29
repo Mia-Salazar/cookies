@@ -12,6 +12,7 @@ import codemotion from "../assets/img//logos/codemotion.png";
 import commit from "../assets/img/logos/commit.png";
 import sirviendo from "../assets/img/logos/sirviendo.svg";
 import wtm from "../assets/img/logos/wtmambassador.png";
+import aragon from "../assets/img/logos/aragon.jpg";
 
 export const collaborationsArray = [
     {
@@ -121,6 +122,14 @@ export const volunteerArray = [
 ]
 
 export const interviewArray = [
+    {
+        alt:"Buenos días aragon",
+        imageSrc: aragon,
+        imageHref: "https://www.aragonplay.es/show/buenos-dias-aragon-informativo/episode/buenos-dias-aragon-informativo-26-11-2026-07-00",
+        title: "collaborations.aragonOne",
+        year: "collaborations.aragonTwo",
+        description: "collaborations.aragonThree",
+    },
     {
         alt:"Disco duro de roer",
         imageSrc: disco,

@@ -190,6 +190,7 @@
         "trains": "Buscador de trenes"
     },
     "awards": {
+        "diarioAragon": "Buenos días Aragón. 26 noviembre 2026. Fui entrevistada en el programa de radio Buenos Días Aragón, hablando sobre mi papel como organizadora de la a11yconf y de mi charla en dicha conferencia. Disponible en el momento 03:19:30",
         "weaaareinfinity": "weAAAre. 22 diciembre. Online. Infinity war: Accesibilidad vs ciberseguridad",
         "clau": "CLAU, Congreso Latinoamericano de Accesibilidad y Usabilidad. 19 noviembre. Online. Atributos ARIA: El sexto sentido de la accesibilidad",
         "nerdearla": "Nerdearla Mexico. 18 noviembre. Online. ¡Hola, mamá!: Accesibilidad para los que no nacieron digitales",
@@ -302,6 +303,9 @@
         "itThree": "Participé en una entrevista para IT Gals en la que conté qué ha había desde entonces y cómo había evolucionado en su carrera.",
         "itGalsTwo": "22 enero 2021",
         "itGalsThree": "Participé en una entrevista para IT Gals en la que hablé sobre cómo pasé de ser experta en Publicidad en Corea del Norte a ser Frontend Developer.",
+        "aragonOne": "Buenos Días Aragon, Aragón Radio",
+        "aragonTwo": "26 noviembre 2026, 10:25 am",
+        "aragonThree": "Fui entrevistada en el programa de radio Buenos Días Aragón, hablando sobre mi papel como organizadora de la a11yconf y de mi charla en dicha conferencia. Disponible en el momento 03:19:30",
         "teleOne": "Telemadrid",
         "teleTwo": "4 noviembre 2023",
         "teleThree": "Me entrevistaron en TeleMadrir hablando de los juegos de mesa",
