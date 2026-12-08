@@ -69,14 +69,14 @@ export const speechesArray = [
 	},
 	{ 
 		isWorkshop: false, 
-		hasVideo: false, 
+		hasVideo: true, 
 		year: 2026, 
 		lang: "es", 
 		aria: "awards.talks", 
 		icon: "microphone", 
 		text: "awards.nerdearla",
 		imageSrc: nerdearla,
-		speechLink: "https://nerdearla.com/en/speakers/mia-salazar/"
+		speechLink: "https://www.youtube.com/watch?v=6syOn6syBX0"
 	},
 	{ 
 		isWorkshop: false, 
