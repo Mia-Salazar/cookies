@@ -190,6 +190,8 @@
         "trains": "Buscador de trenes"
     },
     "awards": {
+        "techriders": " Tech Riders Talks. Participé en el capítulo 6 de la temporada 3, llamado Accesibilidad web: tecnología para todos (y por qué seguimos olvidándola)",
+        "pintegaconf": "Pintegaconf. 10 abril. A Coruña. Infinity war: Accesibilidad vs ciberseguridad",
         "diarioAragon": "Buenos días Aragón. 26 noviembre 2026. Fui entrevistada en el programa de radio Buenos Días Aragón, hablando sobre mi papel como organizadora de la a11yconf y de mi charla en dicha conferencia. Disponible en el momento 03:19:30",
         "weaaareinfinity": "weAAAre. 22 diciembre. Online. Infinity war: Accesibilidad vs ciberseguridad",
         "clau": "CLAU, Congreso Latinoamericano de Accesibilidad y Usabilidad. 19 noviembre. Online. Atributos ARIA: El sexto sentido de la accesibilidad",
@@ -259,9 +261,12 @@
     },
     "collaborations": {
         "volunteering": "Voluntariado",
-        "wtmOne": "Embajadora Women TechMaker",
-        "wtmTwo": "Septiembre 2026 - actualidad",
-        "wtmThree": "Formo parte de Women TechMakers, un grupo de 512 mujeres en todo el mundo apasionadas en empoderar las comunidades organizando eventos, dando charlas, creando cotnenido y mentorizando, con acceso a una comunidad global de recursos, otras embajadras y con el objetivo d ayudar a contruir un mundo en el que las mujeres prosperes en el mundo tecnológico.",
+        "techridersOne": "Embajadora Women TechMaker",
+        "techridersTwo": "Septiembre 2026 - actualidad",
+        "techridersThree": "Participé en el capítulo 6 de la temporada 3, llamado Accesibilidad web: tecnología para todos (y por qué seguimos olvidándola)",
+        "wtmOne": "Tech Riders Talks",
+        "wtmTwo": "14 diciembre 2026",
+        "wtmThree": "Formo parte de Women TechMakers, un grupo de 512 mujeres en todo el mundo apasionadas en empoderar las comunidades organizando eventos, dando charlas, creando contenido y mentorizando, con acceso a una comunidad global de recursos, otras embajadras y con el objetivo d ayudar a contruir un mundo en el que las mujeres prosperes en el mundo tecnológico.",
         "commitOne": "Embajadora CommitConf",
         "commitTwo": "14 abril 2026 - 6 junio 2026",
         "commitThree": "Durante la edición del año 2026 de la conferencia CommitConf, formé parte de su grupo de embajadores hablando de la conferencia y ayudando a promocionar un evento tan especial",
@@ -279,7 +284,7 @@
         "sirviendoThree": "El día 2 de octubre, en los premios Sirviendo Código, fui la presentadora de la categoría Codemami, presentando junto a David Gómez a las tres personas finalistas de la categoría",
         "a11yOne": "Organizadora a11yconf",
         "a11yTwo": "marzo 2026 - actualidad",
-        "a11yThree": "Formo parte de la organización de la 2º edición de la conferencia más importante de accesibilidad de España, a11yconf. Principalmente mi función es la de dar vida a todas las redes sociales: linkedin, twitter, bluesky, mastodon e instagram, con ayudas en otras áreas de la organización, como la selección de charlas.",
+        "a11yThree": "Formo parte de la organización desde la 2º edición de la a11yconf, la conferencia más importante de accesibilidad de España. Principalmente mi función es la de dar vida a todas las redes sociales: linkedin, twitter, bluesky, mastodon e instagram, con ayudas en otras áreas de la organización, como la selección de charlas y la fotografía, entre otros.",
         "techOne": "Mentorizada en techSHEssions",
         "techTwo": "octubre 2023 - enero 2024",
         "techThree": "Fui mentorizada en este programa, siendo mi mentora Marisa Martín Serrano, y realicé 3 charlas, una de 10 minutas, una de 15 minutos y una de 20 minutos.",
@@ -314,7 +319,10 @@
         "discoThree": "Tuve una conversación con Disco Duro de Roer en la que hablamos de accesibilidad web",
         "opOne": "Opgroun",
         "opTwo": "30 marzo 2022",
-        "opThree": "Me entrevistaron en Opground sobre mis primeros pasos y el desarrollo de mi carrera."
+        "opThree": "Me entrevistaron en Opground sobre mis primeros pasos y el desarrollo de mi carrera.",
+        "collaboTechMOne": "Organizadora techSHEssions",
+        "collaboTechMTwo": "Noviembre 2026 - mayo 2027",
+        "collaboTechMThree": "Organizadora de la sexta edición de techSHEssions, ocupándome de la comunicación del programa, del contacto con las mentoras y los espacios"
     },
     "articles": {
         "30": "Aquí puedes ver los 30 artículos más recientes.",

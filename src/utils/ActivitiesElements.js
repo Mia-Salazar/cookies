@@ -33,8 +33,20 @@ import nerdearla from "../assets/img/eventos/nerdearla.png"
 import a11yconf26 from "../assets/img/eventos/mia-es.jpg"
 import freson from "../assets/img/eventos/freson.jpg"
 import weaaareinfinity from "../assets/img/eventos/weaaareinfinity.png"
+import pintega from "../assets/img/eventos/pintega.jpeg"
 
 export const speechesArray = [
+	{ 
+		isWorkshop: false, 
+		hasVideo: false, 
+		year: 2027, 
+		lang: "es", 
+		aria: "awards.talks", 
+		icon: "microphone", 
+		text: "awards.pintegaconf",
+		imageSrc: pintega,
+		speechLink: "https://pintegaconf.es/#ponentes"
+	},
 	{ 
 		isWorkshop: false, 
 		hasVideo: false, 
@@ -556,6 +568,12 @@ export const speechesArray = [
 ]
 
 export const interviewsArray = [
+	{ year: 2026, 
+		lang: "es", 
+		aria: "awards.interviewText", 
+		icon: "venus", 
+		text: "awards.techriders", 
+		speechLink: "https://www.youtube.com/watch?v=sI-dxqrY5lQ&feature=youtu.be" },
 	{ year: 2026, 
 		lang: "es", 
 		aria: "awards.interviewText", 

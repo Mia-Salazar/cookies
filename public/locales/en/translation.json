@@ -190,6 +190,8 @@
         "trains": "Train data finder"
     },
     "awards": {
+        "techriders": "Tech Riders Talks. I took part in episode 6 of season 3, titled 'Web Accessibility: Technology for All (and Why We Keep Forgetting It)'",
+        "pintegaconf": "Pintegaconf. April 10th. A Coruña. Infinity war: Accessibility vs cybersegurity",
         "diarioAragon": "Buenos días Aragon. November 26, 2026. I was interviewed on the radio program 'Buenos Días Aragón,' where I spoke about my role as an organizer of a11yconf and about my talk at that conference. Available at the 03:19:30 mark.",
         "weaaareinfinity": "weAAAre. December 22nd. Online. Infinity war: Accessibility vs cybersegurity",
         "clau": "CLAU, Latin American Congress on Accessibility and Usability. November 19th. Online. ARIA Attributes: The sixth sense of accessibility",
@@ -261,6 +263,9 @@
         "aragonThree":  "I was interviewed on the radio program 'Buenos Días Aragón,' where I spoke about my role as an organizer of a11yconf and about my talk at that conference. Available at the 03:19:30 mark."
     },
     "collaborations": {
+        "techridersOne": "Women Techmakers Ambassador",
+        "techridersTwo": "September 2026 – present",
+        "techridersThree": "I participated in episode 6 of season 3, titled 'Web Accessibility: Technology for All (and Why We Keep Forgetting It)'",
         "volunteering": "Volunteering",
         "wtmOne": "Women TechMaker Ambassador",
         "wtmTwo": "September 2026 - now",
@@ -279,7 +284,7 @@
         "sirviendoThree": "On October 2nd, at the Sirviendo Código awards, I hosted the Codemami category, presenting the three finalists alongside David Gómez.",
         "a11yOne": "Organizer a11yconf",
         "a11yTwo": "March 2026 - present",
-        "a11yThree": "I am part of the organizing team for the 2nd edition of Spain's most important accessibility conference, a11yconf. My main role is to manage all the social media networks: LinkedIn, Twitter, Bluesky, Mastodon, and Instagram, with support in other areas of the organization.",
+        "a11yThree": "I have been part of the organizing team since the second edition of a11yconf, the most significant accessibility conference in Spain. My primary role is managing our social media presence—including LinkedIn, Twitter, Bluesky, Mastodon, and Instagram—while also providing support in other areas, such as selecting talks and handling photography, among others.",
         "text": "I really enjoy contributing to the community, which is why I've collaborated with several organizations by mentoring, participating in interviews, game jams, or volunteering.",
         "mentorship": "Mentorship",
         "collaboration": "Collaborations and awards",
@@ -314,7 +319,10 @@
         "opTwo": "March 30, 2022",
         "opThree": "I was interviewed on Opground about my first steps and the development of my career.",
         "lesOne": "Ludo Ergo Sum",
-        "lesTwo": "September 23, 2023"
+        "lesTwo": "September 23, 2023",
+        "collaboTechMOne": "Organizer of techSHEssions",
+        "collaboTechMTwo": "November 2026 – May 2027",
+        "collaboTechMThree": "Organizer of the sixth edition of techSHEssions, managing program communications and coordinating with mentors and venues"
     },
     "articles": {
         "30": "Here you can check my latest 30 articles.",

@@ -13,6 +13,7 @@ import commit from "../assets/img/logos/commit.png";
 import sirviendo from "../assets/img/logos/sirviendo.svg";
 import wtm from "../assets/img/logos/wtmambassador.png";
 import aragon from "../assets/img/logos/aragon.jpg";
+import techriders from "../assets/img/logos/techriders_es_logo.jpeg"
 
 export const collaborationsArray = [
     {
@@ -38,6 +39,14 @@ export const collaborationsArray = [
         title: "collaborations.wtmOne",
         year: "collaborations.wtmTwo",
         description: "collaborations.wtmThree",
+    },
+    {
+        alt:"TechSHEssions",
+        imageSrc: techSHE,
+        imageHref: "https://techshessions.com/",
+        title: "collaborations.collaboTechMOne",
+        year: "collaborations.collaboTechMTwo",
+        description: "collaborations.collaboTechMThree",
     },
     {
         alt:"Sirviendo código",
@@ -122,6 +131,14 @@ export const volunteerArray = [
 ]
 
 export const interviewArray = [
+    {
+        alt:"TechRiders",
+        imageSrc: techriders,
+        imageHref: "https://www.youtube.com/watch?v=sI-dxqrY5lQ&feature=youtu.be",
+        title: "collaborations.techridersOne",
+        year: "collaborations.techridersTwo",
+        description: "collaborations.techridersThree",
+    },
     {
         alt:"Buenos días aragon",
         imageSrc: aragon,

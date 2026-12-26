@@ -19,6 +19,8 @@ import lechazo from "../assets/img/logos/lechazologo.png";
 import guarandinga from "../assets/img/logos/guarandinga.JPG";
 import wp from "../assets/img/logos/wp.png";
 import nerdearla from "../assets/img/logos/nerdearla.webp";
+import clau from "../assets/img/logos/clau-logo.webp";
+import pintegaconf from "../assets/img/logos/pintega.png";
 
 export const conferencesArray  = [
     { alt: "CommitConf", href: "https://commit-conf.com/", image: commit },
@@ -28,6 +30,7 @@ export const conferencesArray  = [
     { alt: "Universidad de Nebrija", href: "https://www.nebrija.com/", image: uni },
     { alt: "Talent Arena", href: "https://talentarena.tech/es/", image: talent },
     { alt: "Universitat Oberta Catalunya", href: "https://www.uoc.edu/", image: uoc },
+    { alt: "Congreso Latinoamericano de Accesibilidad y Usabilidad", href: "https://clau.global/", image: clau },
     { alt: "Google Developers Group", href: "https://gdg.community.dev/gdg-madrid/", image: gdg },
     { alt: "Nerdearla Mexico", href: "https://nerdearla.com/", image: nerdearla },
     { alt: "Wordpress Accessibility Day", href: "https://wpaccessibility.day/2026/", image: wp },
@@ -35,6 +38,7 @@ export const conferencesArray  = [
     { alt: "LechazoConf", href: "https://lechazoconf.com/", image: lechazo },
     { alt: "Women Tech Makers Madrid", href: "https://wtmgdgmadrid.github.io/", image: wtm },
     { alt: "weAAAre", href: "https://www.weaaare.com/", image: weaaare },
+    { alt: "PintegaConf", href: "https://pintegaconf.es/", image: pintegaconf },
     { alt: "Extremadura Digital Day", href: "https://extremaduradigitalday.com/", image: EEE },
     { alt: "Adopta un junior", href: "https://adoptaunjunior.es/", image: adopta },
     { alt: "Salmorejo Tech", href: "https://salmorejo.tech/2026/", image: salmorejo },
